@@ -1,5 +1,7 @@
 # Terraform Provider for Devsy
 
+> Development has moved to [devsy-org/providers](https://github.com/devsy-org/providers/tree/main/terraform). This repository only hosts releases. Open issues and pull requests there.
+
 ## Getting started
 
 The provider is available for auto-installation using
